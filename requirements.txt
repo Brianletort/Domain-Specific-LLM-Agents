@@ -1,0 +1,29 @@
+# Core ML and AI libraries
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.12.0
+accelerate>=0.20.0
+peft>=0.4.0
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Database connectivity
+pymysql>=1.0.0
+
+# Web interface (optional)
+fastapi>=0.100.0
+uvicorn>=0.22.0
+gradio>=3.40.0
+
+# Utilities
+tqdm>=4.65.0
+requests>=2.31.0
+huggingface-hub>=0.16.0
+
+# Optional: For advanced features
+# bitsandbytes>=0.41.0  # For 8-bit quantization
+# wandb>=0.15.0  # For experiment tracking
+# tensorboard>=2.13.0  # For training visualization
